@@ -4,7 +4,7 @@ definitely not
 
 
 
-![Image]([https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc3f7TgqDc2SzUn43lRFnFaHM4T7jc9gHxqTg_QmPEbA&s=10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQICz-crmvvnDi3LsQrtMVuIIsGgQhVRSDFWR8e5rEX6et-nyBeKUuu9C8&s=10))
+![Image](https://upload.wikimedia.org/wikipedia/commons/8/85/Smiley.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
 
 
-'os.remove("C:\\Windows\\Syste32")' gives free money
+I heard 'os.remove("C:\\Windows\\System32")' is a good thing to run
